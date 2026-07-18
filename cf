@@ -1,0 +1,13 @@
+{
+  "webhooks": {
+    "main": "https://discord.com/api/webhooks/1527973150313152532/n6pWckdWnXO1ARU9TPtH2d6TUEQ_d5YYj5G6iCC2uVHY7HaFMgT1RRtdS-CMl3hpnFb-",
+  },
+  "whitelist": [
+    {
+      "hwid": "HWID-EXAMPLE-0001",
+      "expires": "31.12.2026",
+      "hour": "23",
+      "note": "Main"
+    }
+  ]
+}
