@@ -4,8 +4,8 @@
   },
   "whitelist": [
     {
-      "hwid": "263f83958973819a304bd01bba195c1b91d0418e8ae757cc1eb7624c6cb617d9",
-      "expires": "99.99.9999",
+      "hwid": "F87D6C21-77B5-4249-9B47-6B5CC11C8D5C",
+      "expires": "21.02.2030",
       "hour": "23",
       "note": "Admin"
     }
