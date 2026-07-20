@@ -4,10 +4,16 @@
   },
   "whitelist": [
     {
-      "hwid": "HWID-EXAMPLE-0001",
-      "expires": "31.12.2026",
+      "hwid": "263f83958973819a304bd01bba195c1b91d0418e8ae757cc1eb7624c6cb617d9",
+      "expires": "99.99.9999",
       "hour": "23",
-      "note": "Main"
+      "note": "Admin"
+    }
+    {
+      "hwid": "655efb5ac55938b8f186399f861d504fbcf24213cae1143e1c3fe3a227241b80",
+      "expires": "99.99.9999",
+      "hour": "23",
+      "note": "KermefanKEY"
     }
   ]
 }
